@@ -1,0 +1,43 @@
+# Jade2Rebar Messages - English
+# Language: en_US
+# Theme: Catppuccin Mocha
+#
+# Color Format:
+#   Standard: &a, &b, &c, &d, &e, &f, &l (bold), etc.
+#   Hex:      #{RRGGBB}  (e.g., #{f38ba8})
+
+command:
+  help:
+    header: "#{b4befe}&l ╭────────── &fJade2Rebar #{b4befe}&l──────────╮"
+    reload: "  #{a6e3a1}● #{cdd6f4}/jade2rebar reload #{6c7086}- Reload config (Admin)"
+    status: "  #{a6e3a1}● #{cdd6f4}/jade2rebar status #{6c7086}- View status info"
+    detect: "  #{a6e3a1}● #{cdd6f4}/jade2rebar detect #{6c7086}- Detect client (Admin)"
+    footer: "#{b4befe}&l ╰─────────────────────────────────────╯"
+  
+  reload:
+    success: "#{a6e3a1}✓ #{cdd6f4}Configuration reloaded"
+    no-permission: "#{f38ba8}✗ #{cdd6f4}You don't have permission to execute this command"
+  
+  status:
+    header: "#{b4befe}&l ╭────────── &fSystem Status #{b4befe}&l──────────╮"
+    version: "  #{cba6f7}◆ #{bac2de}Version: #{a6e3a1}{version}"
+    jade-players: "  #{89b4fa}◆ #{bac2de}Detected Jade players: #{89dceb}{count}"
+    active-connections: "  #{94e2d5}◆ #{bac2de}Active connections: #{a6e3a1}{count}"
+    player-list: "  #{b4befe}◆ #{bac2de}Player list:"
+    player-entry: "    #{6c7086}▸ #{cdd6f4}{name}"
+    footer: "#{b4befe}&l ╰─────────────────────────────────────╯"
+  
+  detect:
+    player-only: "#{f38ba8}✗ #{cdd6f4}This command can only be executed by players"
+    no-permission: "#{f38ba8}✗ #{cdd6f4}You don't have permission to execute this command"
+    starting: "#{89dceb}⟳ #{cdd6f4}Detecting client..."
+
+error:
+  general: "#{f38ba8}✗ #{cdd6f4}Error: #{aba0ac}{message}"
+  player-not-found: "#{f38ba8}✗ #{cdd6f4}Player not found"
+  invalid-arguments: "#{f38ba8}✗ #{cdd6f4}Invalid arguments"
+
+info:
+  plugin-enabled: "#{a6e3a1}✓ #{cdd6f4}Plugin enabled"
+  plugin-disabled: "#{f38ba8}✗ #{cdd6f4}Plugin disabled"
+  config-reloaded: "#{a6e3a1}✓ #{cdd6f4}Configuration reloaded"

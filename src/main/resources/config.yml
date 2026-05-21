@@ -1,0 +1,59 @@
+# Jade2Rebar Configuration
+# Bridges Rebar WAILA system to Jade client mod
+
+# Basic Settings
+settings:
+  # Enable plugin
+  enabled: true
+  
+  # Debug mode
+  debug: false
+  
+  # Auto-detect all online players on startup
+  auto-detect-on-startup: true
+
+# Language Settings
+language:
+  # Language code: zh_CN, en_US
+  locale: "zh_CN"
+
+# Jade Client Detection Configuration
+detection:
+  # Detection timeout (milliseconds)
+  timeout-ms: 5000
+  
+  # Use custom handshake protocol
+  use-custom-handshake: true
+  
+  # Detection frequency (ticks), -1 means detect only once
+  detection-interval: -1
+
+# Packet Sending Configuration
+packet-sending:
+  # Throttle interval (milliseconds)
+  throttle-interval-ms: 100
+  
+  # Maximum retry count
+  max-retries: 3
+  
+  # Retry delay (milliseconds)
+  retry-delay-ms: 10
+
+# WAILA Conversion Configuration
+waila-conversion:
+  # Preserve original color information
+  preserve-colors: true
+  
+  # Convert progress bar
+  convert-progress-bar: true
+  
+  # Maximum text length (excess will be truncated)
+  max-text-length: 256
+
+# Logging Configuration
+logging:
+  # Verbose logging
+  verbose: false
+  
+  # Log packet content (debug only, affects performance)
+  log-packet-content: false
