@@ -1,1 +1,1 @@
-rootProject.name = "Jade2Rebar"
+rootProject.name = "Lapis-Jade2Rebar"

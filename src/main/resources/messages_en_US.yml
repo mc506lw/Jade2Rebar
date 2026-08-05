@@ -1,4 +1,4 @@
-# Jade2Rebar Messages - English
+# Lapis-Jade2Rebar Messages - English
 # Language: en_US
 # Theme: Catppuccin Mocha
 #
@@ -8,7 +8,7 @@
 
 command:
   help:
-    header: "#{b4befe}&l ╭────────── &fJade2Rebar #{b4befe}&l──────────╮"
+    header: "#{b4befe}&l ╭────────── &fLapis-Jade2Rebar #{b4befe}&l──────────╮"
     reload: "  #{a6e3a1}● #{cdd6f4}/jade2rebar reload #{6c7086}- Reload config (Admin)"
     status: "  #{a6e3a1}● #{cdd6f4}/jade2rebar status #{6c7086}- View status info"
     detect: "  #{a6e3a1}● #{cdd6f4}/jade2rebar detect #{6c7086}- Detect client (Admin)"

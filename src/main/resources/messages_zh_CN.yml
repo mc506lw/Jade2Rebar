@@ -1,4 +1,4 @@
-# Jade2Rebar Messages - Chinese (Simplified)
+# Lapis-Jade2Rebar Messages - Chinese (Simplified)
 # Language: zh_CN
 # Theme: Catppuccin Mocha
 # 
@@ -8,7 +8,7 @@
 
 command:
   help:
-    header: "#{b4befe}&l ╭────────── &fJade2Rebar #{b4befe}&l──────────╮"
+    header: "#{b4befe}&l ╭────────── &fLapis-Jade2Rebar #{b4befe}&l──────────╮"
     reload: "  #{a6e3a1}● #{cdd6f4}/jade2rebar reload #{6c7086}- 重载配置 (管理员)"
     status: "  #{a6e3a1}● #{cdd6f4}/jade2rebar status #{6c7086}- 查看状态信息"
     detect: "  #{a6e3a1}● #{cdd6f4}/jade2rebar detect #{6c7086}- 检测客户端 (管理员)"

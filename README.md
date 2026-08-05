@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="readme-header.png" alt="Jade2Rebar" width="600">
+<img src="readme-header.png" alt="Lapis-Jade2Rebar" width="600">
 
 <p><b>Bridge Rebar WAILA System to Jade Client Mod</b></p>
 
-[![License](https://img.shields.io/github/license/mc506lw/Jade2Rebar)](LICENSE)&nbsp;
+[![License](https://img.shields.io/github/license/LapisWorks/Lapis-Jade2Rebar)](LICENSE)&nbsp;
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.3.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)&nbsp;
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.1.2-62B47A?style=flat-square&logo=minecraft&logoColor=white)](https://www.minecraft.net/)&nbsp;
 [![Version](https://img.shields.io/badge/v1.0.0-00FF88?style=flat-square)](#)&nbsp;
@@ -109,13 +109,13 @@
 ### Build from Source
 
 ```bash
-git clone https://github.com/mc506lw/Jade2Rebar.git
-cd Jade2Rebar
+git clone https://github.com/LapisWorks/Lapis-Jade2Rebar.git
+cd Lapis-Jade2Rebar
 
 # Place rebar-0.39.0.jar in libs/
 D:\gradle-9.4.0\bin\gradle.bat build
 
-# Output: build/libs/Jade2Rebar-1.0.0.jar
+# Output: build/libs/Lapis-Jade2Rebar-1.0.0.jar
 ```
 
 </td>
@@ -129,7 +129,7 @@ D:\gradle-9.4.0\bin\gradle.bat build
 gradle copyToServer
 
 # Or manually:
-cp build/libs/Jade2Rebar-1.0.0.jar /path/to/server/plugins/
+cp build/libs/Lapis-Jade2Rebar-1.0.0.jar /path/to/server/plugins/
 ```
 
 > **Note**: Ensure `Rebar.jar` is already installed in your server's `plugins` folder.
